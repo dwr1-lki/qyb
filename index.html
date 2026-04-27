@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1d1d1f">
+    <title>Apple - 官方网站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0071e3',
+                        secondary: '#f5f5f7',
+                        dark: '#1d1d1f',
+                        light: '#fbfbfd',
+                        'apple-gray': '#6e6e73',
+                        'apple-dark-gray': '#1d1d1f',
+                        'apple-blue': '#0066cc',
+                        'apple-light-blue': '#2997ff'
+                    },
+                    fontFamily: {
+                        sf: ['-apple-system', 'BlinkMacSystemFont', 'San Francisco', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 0 10px rgba(0,0,0,0.1);
+            }
+            .hover-lift {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-5px);
+            }
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .scrollbar-hide {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+        }
+    </style>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .hero-section {
+            height: 70vh;
+        }
+        
+        @media (min-width: 768px) {
+            .hero-section {
+                height: 90vh;
+            }
+        }
+    </style>
+</head>
+<body class="font-sf bg-white text-dark overflow-x-hidden">
+    <header class="fixed w-full top-0 z-50 bg-dark/98 backdrop-blur-md transition-all duration-300">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-14 md:h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-white mr-6">
+                        <i class="fa fa-apple text-lg md:text-xl"></i>
+                    </a>
+                    <nav class="hidden md:flex space-x-6">
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">Mac</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">iPad</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">iPhone</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">Watch</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">Vision</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">AirPods</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">TV & Home</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">娱乐</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">配件</a>
+                        <a href="#" class="text-white/70 hover:text-white text-xs md:text-sm transition-colors">支持</a>
+                    </nav>
+                </div>
+                
+                <div class="flex items-center space-x-4 md:space-x-6">
+                    <a href="search_page.html" class="text-white/70 hover:text-white transition-colors">
+                        <i class="fa fa-search text-xs md:text-sm"></i>
+                    </a>
+                    <a href="#" class="text-white/70 hover:text-white transition-colors">
+                        <i class="fa fa-shopping-bag text-xs md:text-sm"></i>
+                    </a>
+                    <button class="md:hidden text-white/70 hover:text-white transition-colors" id="mobile-menu-button">
+                        <i class="fa fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="md:hidden hidden bg-dark absolute w-full top-14 left-0 py-3 px-4" id="mobile-menu">
+            <div class="border-b border-gray-700 py-2 mb-3">
+                <input type="text" placeholder="搜索 Apple" class="w-full bg-gray-800 rounded-md px-4 py-2 text-white text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <nav class="space-y-1">
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">Mac</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">iPad</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">iPhone</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">Watch</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">Vision</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">AirPods</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">TV & Home</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">娱乐</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">配件</a>
+                <a href="#" class="block text-white text-base py-2 px-2 rounded hover:bg-gray-800 transition-colors">支持</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="pt-14 bg-light">
+        <div class="container mx-auto px-4 py-3 md:py-4 text-center">
+            <p class="text-xs md:text-sm text-apple-gray">以旧换新，享受最高 ¥6,600 的折抵优惠。<a href="apple_product_intro.html" class="text-apple-blue hover:underline" target="_blank">了解详情</a></p>
+        </div>
+    </div>
+
+    <main>
+        <section class="relative hero-section bg-apple-dark-gray overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="slideshow-container">
+                    <div class="mySlides fade">
+                        <img src="https://picsum.photos/id/1/1600/900" alt="iPhone 15 Pro" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="https://picsum.photos/id/2/1600/900" alt="iPhone 15 Pro" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="https://picsum.photos/id/3/1600/900" alt="iPhone 15 Pro" class="w-full h-full object-cover object-center">
+                    </div>
+                </div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10"></div>
+            <div class="relative z-20 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center text-white pt-8">
+                <h2 class="text-2xl md:text-3xl lg:text-5xl font-bold mb-2 tracking-tight">iPhone 15 Pro</h2>
+                <h3 class="text-lg md:text-xl lg:text-2xl font-medium mb-4 md:mb-6 tracking-tight">钛金属，强得很。</h3>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="text-apple-light-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        了解更多 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                    <a href="purchase_page.html" target="_blank" class="text-apple-light-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        购买 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <div class="bg-white h-6 md:h-12"></div>
+        
+        <section class="relative hero-section bg-apple-dark-gray overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://picsum.photos/id/2/1600/900" alt="Apple Watch Series 9" class="w-full h-full object-cover object-center">
+            </div>
+            <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center text-white pt-8">
+                <div class="flex items-center mb-2">
+                    <i class="fa fa-apple text-xl md:text-3xl mr-2"></i>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight">Apple Watch Series 9</h2>
+                </div>
+                <h3 class="text-lg md:text-xl font-medium mb-4 md:mb-6 tracking-tight">双击，一拍即合。</h3>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="text-apple-light-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        了解更多 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                    <a href="#" class="text-apple-light-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        购买 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <div class="bg-white h-6 md:h-12"></div>
+        
+        <section class="relative hero-section bg-light overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://picsum.photos/id/3/1600/900" alt="iPad Pro" class="w-full h-full object-cover object-center">
+            </div>
+            <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center pt-8">
+                <div class="flex items-center mb-2">
+                    <i class="fa fa-apple text-xl md:text-3xl mr-2"></i>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight">iPad Pro</h2>
+                </div>
+                <h3 class="text-lg md:text-xl font-medium mb-4 md:mb-6 tracking-tight">超乎想象。</h3>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="text-apple-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        了解更多 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                    <a href="#" class="bg-blue-500 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-full text-sm transition-colors">探索更多关于Apple</a>
+                    <a href="purchase_page.html" target="_blank" class="text-apple-blue text-base md:text-lg hover:underline flex items-center justify-center transition-colors">
+                        购买 <i class="fa fa-chevron-right ml-1 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 p-3 md:p-4">
+            <div class="relative h-[50vh] md:h-[60vh] bg-apple-dark-gray overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/4/800/1200" alt="Mac Studio" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2 text-white"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-white tracking-tight">Mac Studio</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 text-white tracking-tight">超强性能，超紧凑设计。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="purchase_page.html" target="_blank" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            购买 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] md:h-[60vh] bg-black overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/5/800/1200" alt="Vision Pro" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2 text-white"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-white tracking-tight">Vision Pro</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 text-white tracking-tight">首个空间计算设备。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            预约 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] md:h-[60vh] bg-light overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/6/800/1200" alt="iPhone 15" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold tracking-tight">iPhone 15</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 tracking-tight">灵动岛，超有料。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="purchase_page.html" target="_blank" class="text-apple-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            购买 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] md:h-[60vh] bg-apple-dark-gray overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/7/800/1200" alt="Apple Watch Ultra 2" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2 text-white"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-white tracking-tight">Apple Watch Ultra 2</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 text-white tracking-tight">极限，尽在掌握。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            购买 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] md:h-[60vh] bg-apple-dark-gray overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/8/800/1200" alt="AirPods Pro" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2 text-white"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-white tracking-tight">AirPods Pro</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 text-white tracking-tight">自适应均衡，全新体验。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="#" class="text-apple-light-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            购买 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] md:h-[60vh] bg-light overflow-hidden rounded-lg hover-lift group">
+                <div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-105">
+                    <img src="https://picsum.photos/id/9/800/1200" alt="Apple Card" class="w-full h-full object-cover object-center">
+                </div>
+                <div class="relative z-10 container mx-auto px-4 h-full flex flex-col items-center justify-center text-center">
+                    <div class="flex items-center mb-2">
+                        <i class="fa fa-apple text-lg md:text-2xl mr-2"></i>
+                        <h2 class="text-xl md:text-2xl lg:text-3xl font-bold tracking-tight">Apple Card</h2>
+                    </div>
+                    <h3 class="text-sm md:text-base lg:text-lg font-medium mb-3 md:mb-4 tracking-tight">无年费，无手续费，现金返还。</h3>
+                    <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+                        <a href="#" class="text-apple-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            了解更多 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                        <a href="#" class="text-apple-blue text-sm md:text-base hover:underline flex items-center justify-center transition-colors">
+                            申请 <i class="fa fa-chevron-right ml-1 text-xs md:text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-8 md:py-12 bg-light">
+            <div class="container mx-auto px-4">
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-center mb-6 md:mb-8 tracking-tight">探索更多</h2>
+                <div class="flex overflow-x-auto space-x-3 md:space-x-4 pb-3 md:pb-4 snap-x scrollbar-hide">
+                    <div class="min-w-[280px] md:min-w-[300px] snap-start">
+                        <img src="https://picsum.photos/id/10/400/300" alt="产品1" class="w-full h-48 md:h-60 object-cover rounded-lg">
+                        <h3 class="font-medium mt-2 md:mt-3 text-sm md:text-base tracking-tight">产品名称</h3>
+                        <p class="text-xs md:text-sm text-apple-gray">产品描述</p>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[300px] snap-start">
+                        <img src="https://picsum.photos/id/11/400/300" alt="产品2" class="w-full h-48 md:h-60 object-cover rounded-lg">
+                        <h3 class="font-medium mt-2 md:mt-3 text-sm md:text-base tracking-tight">产品名称</h3>
+                        <p class="text-xs md:text-sm text-apple-gray">产品描述</p>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[300px] snap-start">
+                        <img src="https://picsum.photos/id/12/400/300" alt="产品3" class="w-full h-48 md:h-60 object-cover rounded-lg">
+                        <h3 class="font-medium mt-2 md:mt-3 text-sm md:text-base tracking-tight">产品名称</h3>
+                        <p class="text-xs md:text-sm text-apple-gray">产品描述</p>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[300px] snap-start">
+                        <img src="https://picsum.photos/id/13/400/300" alt="产品4" class="w-full h-48 md:h-60 object-cover rounded-lg">
+                        <h3 class="font-medium mt-2 md:mt-3 text-sm md:text-base tracking-tight">产品名称</h3>
+                        <p class="text-xs md:text-sm text-apple-gray">产品描述</p>
+                    </div>
+                    <div class="min-w-[280px] md:min-w-[300px] snap-start">
+                        <img src="https://picsum.photos/id/14/400/300" alt="产品5" class="w-full h-48 md:h-60 object-cover rounded-lg">
+                        <h3 class="font-medium mt-2 md:mt-3 text-sm md:text-base tracking-tight">产品名称</h3>
+                        <p class="text-xs md:text-sm text-apple-gray">产品描述</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-secondary text-apple-gray pt-8 md:pt-12 pb-6 md:pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-8 mb-6 md:mb-8">
+                <div>
+                    <h3 class="font-bold mb-3 md:mb-4 text-dark text-xs md:text-sm">Shop and Learn</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Mac</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">iPad</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">iPhone</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Watch</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Vision</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">AirPods</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">TV & Home</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">AirTag</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Accessories</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-3 md:mb-4 text-dark text-xs md:text-sm">Services</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Music</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple TV+</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Fitness+</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple News+</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Arcade</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">iCloud</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple One</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Card</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Pay</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Books</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">App Store</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-3 md:mb-4 text-dark text-xs md:text-sm">Account</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Manage Your Apple ID</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Store Account</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">iCloud.com</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-3 md:mb-4 text-dark text-xs md:text-sm">Apple Store</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Find a Store</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Genius Bar</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Today at Apple</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Camp</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Store App</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Refurbished and Clearance</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Financing</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple Trade In</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Order Status</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Shopping Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-3 md:mb-4 text-dark text-xs md:text-sm">For Business</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple and Business</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Shop for Business</a></li>
+                    </ul>
+                    <h3 class="font-bold mt-4 md:mt-6 mb-3 md:mb-4 text-dark text-xs md:text-sm">For Education</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple and Education</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Shop for K-12</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Shop for College</a></li>
+                    </ul>
+                    <h3 class="font-bold mt-4 md:mt-6 mb-3 md:mb-4 text-dark text-xs md:text-sm">For Healthcare</h3>
+                    <ul class="space-y-1.5 md:space-y-2">
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Apple in Healthcare</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Health on Apple Watch</a></li>
+                        <li><a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">Health Records on iPhone</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-300 my-4 md:my-6 pt-4 md:pt-6">
+                <p class="text-xs md:text-sm mb-3 md:mb-4">更多选购方式：<a href="#" class="text-apple-blue hover:underline">查找你附近的 Apple Store</a> 或 <a href="#" class="text-apple-blue hover:underline">其他零售商</a>。或者致电 400-666-8800。</p>
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-xs md:text-sm mb-3 md:mb-0">Copyright © 2023 Apple Inc. 保留所有权利。</p>
+                    <div class="flex flex-wrap justify-center gap-3 md:gap-4 mb-3 md:mb-0">
+                        <a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">隐私政策</a>
+                        <a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">使用条款</a>
+                        <a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">销售政策</a>
+                        <a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">法律信息</a>
+                        <a href="#" class="text-xs md:text-sm hover:text-dark transition-colors">网站地图</a>
+                    </div>
+                    <p class="text-xs md:text-sm">中国大陆</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-dark');
+                header.classList.remove('bg-dark/98');
+            } else {
+                header.classList.remove('bg-dark');
+                header.classList.add('bg-dark/98');
+            }
+        });
+
+        const menuToggle = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href'))?.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1 }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 5000);
+        }
+    </script>
+</body>
+</html>

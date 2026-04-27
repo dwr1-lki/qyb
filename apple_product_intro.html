@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1d1d1f">
+    <title>Apple 产品介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+        
+        h1 {
+            color: #1d1d1f;
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .product-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.25rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .product-card:active {
+            transform: scale(0.98);
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 1rem;
+            background-color: #f5f5f7;
+            border-radius: 8px;
+        }
+        
+        .product-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1d1d1f;
+        }
+        
+        .product-description {
+            color: #6e6e73;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        @media (min-width: 768px) {
+            body {
+                margin: 2rem;
+                padding: 2rem;
+                border: 2px solid #d2d2d7;
+                border-radius: 12px;
+                max-width: 1200px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .product-container {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 2rem;
+            }
+            
+            .product-card {
+                width: 300px;
+            }
+            
+            .product-card:hover {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+            
+            .product-card:active {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Apple 产品介绍</h1>
+    <div class="product-container">
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213717.png" alt="iPhone" class="product-image">
+            <h2 class="product-name">iPhone</h2>
+            <p class="product-description">强大的性能，创新的技术，精致的设计。</p>
+        </div>
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213724.png" alt="MacBook" class="product-image">
+            <h2 class="product-name">MacBook</h2>
+            <p class="product-description">轻薄便携，高效生产力工具。</p>
+        </div>
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213815.png" alt="Apple Watch" class="product-image">
+            <h2 class="product-name">Apple Watch</h2>
+            <p class="product-description">健康监测，智能助手，时尚配饰。</p>
+        </div>
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213828.png" alt="iPad" class="product-image">
+            <h2 class="product-name">iPad</h2>
+            <p class="product-description">多功能平板，适合工作、学习与娱乐。</p>
+        </div>
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213856.png" alt="AirPods" class="product-image">
+            <h2 class="product-name">AirPods</h2>
+            <p class="product-description">高品质无线耳机，带来沉浸式音频体验。</p>
+        </div>
+        <div class="product-card">
+            <img src="121212/微信图片_20250612213717.png" alt="iMac" class="product-image">
+            <h2 class="product-name">iMac</h2>
+            <p class="product-description">一体化台式机，强大性能与精美设计的结合。</p>
+        </div>
+    </div>
+</body>
+</html>

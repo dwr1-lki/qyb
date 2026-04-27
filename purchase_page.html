@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>Apple 产品购买页面</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0071e3',
+                        secondary: '#f5f5f7',
+                        dark: '#1d1d1f',
+                        light: '#fbfbfd',
+                        'apple-gray': '#6e6e73',
+                        'apple-dark-gray': '#1d1d1f',
+                        'apple-blue': '#0066cc',
+                        'apple-light-blue': '#2997ff'
+                    },
+                    fontFamily: {
+                        sf: ['-apple-system', 'BlinkMacSystemFont', 'San Francisco', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .product-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="font-sf bg-white text-dark">
+    <section class="container mx-auto px-4 py-6 border border-gray-200 rounded-xl mb-6">
+        <h1 class="text-xl md:text-2xl font-bold mb-3 text-center">产品介绍</h1>
+        <p class="text-sm md:text-base text-apple-gray text-center">这里是 Apple 产品的详细介绍，涵盖 iPhone、MacBook、iPad 等多种产品的特点和优势。</p>
+    </section>
+    
+    <section class="container mx-auto px-4 pb-6">
+        <h2 class="text-lg md:text-xl font-bold mb-4">全系产品细看</h2>
+        <div class="flex overflow-x-auto space-x-3 pb-3 snap-x scrollbar-hide">
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/1/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/1/400/300" alt="产品1" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品1</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,999</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/2/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/2/400/300" alt="产品2" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品2</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,099</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/3/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/3/400/300" alt="产品3" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品3</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,899</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/4/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/4/400/300" alt="产品4" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品4</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,199</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/5/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/5/400/300" alt="产品5" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品5</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,799</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/6/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/6/400/300" alt="产品6" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品6</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,299</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/7/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/7/400/300" alt="产品7" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品7</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,699</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/8/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/8/400/300" alt="产品8" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品8</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,399</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/9/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/9/400/300" alt="产品9" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品9</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,599</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/10/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/10/400/300" alt="产品10" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品10</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,499</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/11/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/11/400/300" alt="产品11" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品11</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,499</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/12/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/12/400/300" alt="产品12" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品12</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,599</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/13/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/13/400/300" alt="产品13" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品13</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,399</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/14/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/14/400/300" alt="产品14" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品14</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥5,699</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/15/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/15/400/300" alt="产品15" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品15</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,299</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/16/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/16/400/300" alt="产品16" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品16</h3>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/17/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/17/400/300" alt="产品17" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品17</h3>
+                    <p class="text-apple-blue font-bold text-lg">¥4,199</p>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/18/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/18/400/300" alt="产品18" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品18</h3>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/19/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/19/400/300" alt="产品19" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品19</h3>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+            
+            <div class="min-w-[280px] md:min-w-[300px] snap-start bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 product-card">
+                <a href="https://picsum.photos/id/20/1600/900" target="_blank" class="block">
+                    <img src="https://picsum.photos/id/20/400/300" alt="产品20" class="w-full h-48 object-cover transition-transform duration-300 hover:scale-105">
+                </a>
+                <div class="p-3">
+                    <h3 class="font-medium text-base mb-1">产品20</h3>
+                    <button class="w-full mt-3 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-apple-blue transition-colors">
+                        加入购物袋
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="px-4 pb-6">
+        <img src="ZXC.png" alt="ZXC 图片" class="w-full h-auto rounded-xl">
+    </div>
+</body>
+</html>

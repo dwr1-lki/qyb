@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>iPhone 隐私功能 - Apple (中国大陆)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            background-color: #f5f5f7;
+            overflow-x: hidden;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 48px;
+            background-color: rgba(255, 255, 255, 0.98);
+            z-index: 100;
+            border-bottom: 1px solid #d2d2d7;
+            backdrop-filter: blur(20px);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+            padding: 0 16px;
+        }
+        
+        .nav-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 48px;
+            font-size: 12px;
+            color: #1d1d1f;
+            cursor: pointer;
+        }
+        
+        .nav-item.logo {
+            width: 32px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%231d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>');
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        
+        .nav-item.search {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%231d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>');
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        
+        .nav-item.bag {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="%231d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="3" y2="10"></line><line x1="3" y1="14" x2="17" y2="14"></line></svg>');
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        
+        .nav-item.text {
+            display: none;
+            width: auto;
+            padding: 0 8px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        
+        .mobile-menu-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 48px;
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #1d1d1f;
+        }
+        
+        .hero {
+            padding-top: 80px;
+            padding-bottom: 40px;
+            padding-left: 16px;
+            padding-right: 16px;
+            text-align: center;
+            background-color: #f5f5f7;
+        }
+        
+        .hero h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        
+        .hero p {
+            font-size: 1rem;
+            color: #86868b;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        
+        main {
+            padding: 0 16px;
+            padding-bottom: 40px;
+        }
+        
+        .section {
+            margin-bottom: 48px;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        
+        .section-header h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        .section-header p {
+            font-size: 0.95rem;
+            color: #86868b;
+            line-height: 1.5;
+        }
+        
+        .privacy-features {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .feature-card {
+            background-color: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease;
+        }
+        
+        .feature-card:active {
+            transform: scale(0.98);
+        }
+        
+        .feature-image {
+            height: 160px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .feature-content {
+            padding: 20px;
+        }
+        
+        .feature-content h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .feature-content p {
+            color: #86868b;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 14px;
+        }
+        
+        .feature-content .learn-more {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #0071e3;
+        }
+        
+        .feature-content .learn-more i {
+            margin-left: 6px;
+            font-size: 0.8rem;
+        }
+        
+        footer {
+            background-color: #f5f5f7;
+            padding: 32px 16px;
+            border-top: 1px solid #d2d2d7;
+        }
+        
+        .footer-container {
+            max-width: 100%;
+        }
+        
+        .footer-top {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid #d2d2d7;
+            padding-bottom: 20px;
+        }
+        
+        .footer-col h4 {
+            font-size: 0.75rem;
+            color: #86868b;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 8px;
+        }
+        
+        .footer-col ul li a {
+            font-size: 0.8rem;
+            color: #1d1d1f;
+        }
+        
+        .footer-col ul li a:active {
+            color: #0071e3;
+        }
+        
+        .footer-bottom {
+            font-size: 0.7rem;
+            color: #86868b;
+        }
+        
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #86868b;
+        }
+        
+        .footer-links a:active {
+            color: #1d1d1f;
+        }
+        
+        .copyright {
+            margin-top: 8px;
+        }
+        
+        .mobile-menu-overlay {
+            display: none;
+            position: fixed;
+            top: 48px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 99;
+        }
+        
+        .mobile-menu-content {
+            display: none;
+            position: fixed;
+            top: 48px;
+            left: 0;
+            right: 0;
+            background-color: white;
+            z-index: 101;
+            padding: 16px;
+            border-bottom: 1px solid #d2d2d7;
+        }
+        
+        .mobile-menu-content.active,
+        .mobile-menu-overlay.active {
+            display: block;
+        }
+        
+        .mobile-nav-item {
+            padding: 12px 0;
+            font-size: 1rem;
+            color: #1d1d1f;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .mobile-nav-item:last-child {
+            border-bottom: none;
+        }
+        
+        @media (min-width: 768px) {
+            header {
+                height: 44px;
+            }
+            
+            .nav-container {
+                justify-content: center;
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 0 20px;
+            }
+            
+            .nav-item {
+                width: 50px;
+                height: 44px;
+            }
+            
+            .nav-item.text {
+                display: flex;
+            }
+            
+            .mobile-menu-btn {
+                display: none;
+            }
+            
+            .hero {
+                padding-top: 100px;
+                padding-bottom: 60px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+                max-width: 600px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            main {
+                max-width: 980px;
+                margin: 0 auto;
+                padding: 0 20px;
+                padding-bottom: 60px;
+            }
+            
+            .section {
+                margin-bottom: 60px;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .privacy-features {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 24px;
+            }
+            
+            .feature-image {
+                height: 200px;
+            }
+            
+            .feature-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            }
+            
+            .feature-card:active {
+                transform: none;
+            }
+            
+            .footer-container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            
+            .footer-top {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 32px;
+            }
+        }
+        
+        @media (min-width: 992px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="nav-item logo"></div>
+            <div class="nav-item text">iPhone</div>
+            <div class="nav-item text">iPad</div>
+            <div class="nav-item text">Mac</div>
+            <div class="nav-item text">Watch</div>
+            <div class="nav-item text">AirPods</div>
+            <div class="nav-item text">TV & 家居</div>
+            <div class="nav-item text">配件</div>
+            <div class="nav-item text">技术支持</div>
+            <div class="nav-item search"></div>
+            <div class="nav-item bag"></div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    <div class="mobile-menu-content" id="mobileMenuContent">
+        <div class="mobile-nav-item">iPhone</div>
+        <div class="mobile-nav-item">iPad</div>
+        <div class="mobile-nav-item">Mac</div>
+        <div class="mobile-nav-item">Watch</div>
+        <div class="mobile-nav-item">AirPods</div>
+        <div class="mobile-nav-item">TV & 家居</div>
+        <div class="mobile-nav-item">配件</div>
+        <div class="mobile-nav-item">技术支持</div>
+    </div>
+    
+    <section class="hero">
+        <h1>iPhone 隐私功能</h1>
+        <p>探索 iPhone 为保护你的隐私而设计的一系列强大功能。</p>
+    </section>
+    
+    <main>
+        <section class="section">
+            <div class="section-header">
+                <h2>隐私保护功能</h2>
+                <p>iPhone 配备了一系列先进技术，让你能更好地控制自己的信息，同时帮助保护你的隐私。</p>
+            </div>
+            <div class="privacy-features">
+                <div class="feature-card">
+                    <div class="feature-image" style="background-image: url('https://picsum.photos/seed/feature1/600/400');"></div>
+                    <div class="feature-content">
+                        <h3>应用跟踪透明化</h3>
+                        <p>控制哪些应用可以跟踪你在其他公司的应用和网站中的活动，从而保护你的隐私。</p>
+                        <a href="#" class="learn-more">了解更多 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-image" style="background-image: url('https://picsum.photos/seed/feature2/600/400');"></div>
+                    <div class="feature-content">
+                        <h3>智能跟踪防护</h3>
+                        <p>Safari 会自动阻止跨网站跟踪器，不让它们在你浏览网页时建立关于你的个人档案。</p>
+                        <a href="#" class="learn-more">了解更多 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-image" style="background-image: url('https://picsum.photos/seed/feature3/600/400');"></div>
+                    <div class="feature-content">
+                        <h3>端到端加密</h3>
+                        <p>iMessage 和 FaceTime 通话经过端到端加密，只有你和你通信的对象才能看到内容。</p>
+                        <a href="#" class="learn-more">了解更多 <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="#">iPhone</a></li>
+                        <li><a href="#">iPad</a></li>
+                        <li><a href="#">Mac</a></li>
+                        <li><a href="#">Watch</a></li>
+                        <li><a href="#">AirPods</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>支持</h4>
+                    <ul>
+                        <li><a href="#">技术支持</a></li>
+                        <li><a href="#">维修服务</a></li>
+                        <li><a href="#">保修信息</a></li>
+                        <li><a href="#">在线商店</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">Apple 公司</a></li>
+                        <li><a href="#">新闻中心</a></li>
+                        <li><a href="#">工作机会</a></li>
+                        <li><a href="#">投资者关系</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="#">隐私政策</a>
+                    <a href="#">使用条款</a>
+                    <a href="#">销售政策</a>
+                    <a href="#">法律信息</a>
+                    <a href="#">站点地图</a>
+                </div>
+                <div class="copyright">
+                    &copy; 2024 Apple Inc. 保留所有权利。
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenuContent = document.getElementById('mobileMenuContent');
+        const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenuContent.classList.toggle('active');
+            mobileMenuOverlay.classList.toggle('active');
+        });
+        
+        mobileMenuOverlay.addEventListener('click', function() {
+            mobileMenuContent.classList.remove('active');
+            mobileMenuOverlay.classList.remove('active');
+        });
+    </script>
+</body>
+</html>
